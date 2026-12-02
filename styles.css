@@ -1353,3 +1353,16 @@ h1,h2,h3,h4,h5,h6,.direction-card__text h3,.case-card__text h3,.gallery-intro h1
 :root .contact :is(a,button,input,textarea):focus-visible{outline:2px solid #D2E8E9;outline-offset:3px}
 :root .cursor-glow,:root .cursor-glow.is-hovering{mix-blend-mode:normal;background:radial-gradient(circle,#C6858F42 0%,#6F79BD22 35%,transparent 73%)}
 @media(max-width:720px){:root .about__inner{grid-template-columns:minmax(0,1fr);gap:30px}:root .about__portrait{grid-column:1;grid-row:auto;width:min(74vw,330px)}:root .about__content{grid-column:1;grid-row:auto}:root .contact h2{font-size:clamp(24px,5.8vw,30px)!important}}
+
+/* Estuary Rose Dawn — three gallery backgrounds, 2026-12-03. */
+body:has(.work-group[aria-label="Галерея работ 2D"]){--gallery-bg:#BDC5DB;--gallery-shadow:#54679A}
+body:has(.work-group[aria-label="Галерея работ 3D"]){--gallery-bg:#BCDEE3;--gallery-shadow:#337179}
+body:has(.ai-work-portfolio){--gallery-bg:#EFDCE7;--gallery-shadow:#AD5389}
+:root .work-portfolio{background:var(--gallery-bg,var(--paper))}
+:root .work-portfolio .work-card,:root .work-portfolio .ai-gallery__still{box-shadow:0 18px 34px -20px color-mix(in srgb,var(--gallery-shadow,#54679A) 55%,transparent)}
+:root .work-portfolio .work-card:hover,:root .work-portfolio .ai-gallery__still:hover{box-shadow:0 24px 40px -20px color-mix(in srgb,var(--gallery-shadow,#54679A) 75%,transparent);border-color:var(--gallery-shadow,#54679A)}
+:root .work-portfolio .work-card__play,:root .work-portfolio .work-card__zoom{background:#DCDEEF!important;color:#303A75!important}
+:root .work-portfolio .gallery-case-links a,:root .work-portfolio .gallery-bottom .pill{background:#DCDEEF;color:#303A75;border-color:#BEC2E1}
+:root .work-portfolio .gallery-bottom .pill--pink{background:#91CBCD!important;color:#222C3D!important;border:1px solid #337179!important;box-shadow:none!important}
+:root .work-portfolio .gallery-bottom .pill--pink:hover{background:#BCDEE3!important;color:#222C3D!important}
+:root .work-portfolio .gallery-bottom .pill:not(.pill--pink):hover,:root .work-portfolio .gallery-case-links a:hover{background:#4755A7;color:#fff}
