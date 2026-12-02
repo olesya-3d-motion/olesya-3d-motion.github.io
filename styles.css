@@ -1264,3 +1264,53 @@ h1,h2,h3,h4,h5,h6,.direction-card__text h3,.case-card__text h3,.gallery-intro h1
 /* New AI case: quiet editorial type instead of repeating pink BAZÉ highlights */
 .baze-ai-case__brand,.baze-ai-case__pink{color:var(--text)}
 .baze-ai-case__eyebrow{color:var(--lav)}
+
+/* Estuary Rose Dawn - D, 2026-12-02. Color overrides only. */
+:root{
+ --paper:#F8F5F3;--intro:#D2E8E9;--services:#D2E8E9;--cases:#EEE0DC;--card:#FFFDFC;--about:#DCE0EF;--contact:#F8F5F3;
+ --ink:#222C3D;--copy:#34435B;--headline:#4755A7;--act:#4755A7;--over:#3D4787;--annotation:#4755A7;--linecolor:#BDC5DB;
+ --band:#4755A7;--bandink:#FFFFFF;--bandalt:#FFFFFF;--bloom:#DDC2CE;--spot:#B9DDDF;--tag:#E0E3EC
+}
+
+:root{--bg:var(--paper);--panel:var(--card);--panel2:var(--tag);--text:var(--ink);--muted:var(--copy);--accent:var(--headline);--lav:var(--annotation);--line:var(--linecolor);--blue:var(--annotation);--rose:var(--headline);--action:var(--act);--action-hover:var(--over);color-scheme:light}
+:root .lead{background:var(--intro)}
+:root .lead:before{background:radial-gradient(circle,var(--bloom),transparent 68%)}
+:root .lead:before{background:radial-gradient(circle,#DCE0EF,transparent 68%)}
+:root .lead__meta i{background:var(--act);box-shadow:0 0 0 5px var(--tag)}
+:root .directions{background:var(--services)}
+:root .projects{background:var(--cases)}
+:root .direction-card,:root .case-card,:root .work-card,:root .direction-card.pop-in.is-open{background:var(--card);color:var(--ink)}
+:root .direction-card.pop-in.is-visible:hover,:root .case-card:hover,:root .work-card:hover,:root .direction-card.pop-in.is-open{border-color:var(--act);box-shadow:0 14px 36px color-mix(in srgb,var(--ink) 12%,transparent)}
+:root .case-card__tags span,:root .app-chip{background:var(--tag);color:var(--ink)}
+:root .direction-card__view,:root .case-card .pill,:root .gallery-case-links a,:root .pill{background:var(--tag);color:var(--act);border-color:var(--line)}
+:root .direction-card__entry:hover .direction-card__view,:root .case-card:hover .pill,:root .pill:hover,:root .gallery-case-links a:hover{background:var(--act);color:white}
+:root .direction-card:hover .more-icon,:root .direction-card.is-open .more-icon,:root .direction-card__details-button[aria-expanded=true] .more-icon{background:var(--act);color:white}
+:root .about{background:var(--about)}
+:root .contact{background:var(--contact)}
+:root .ticker.ticker--motion{background:var(--band);color:var(--bandink)}
+:root .ticker__item--pink,:root .ticker__star{color:var(--bandalt)}
+:root .site-header .header-cta,:root .pill--pink,:root .work-card__play,:root .work-card__zoom{background:var(--act)!important;color:white!important;border-color:transparent!important;box-shadow:0 5px 15px color-mix(in srgb,var(--act) 20%,transparent)!important}
+:root .site-header .header-cta:hover,:root .pill--pink:hover{background:var(--over)!important}
+:root .site-header{background:linear-gradient(to bottom,var(--paper),color-mix(in srgb,var(--paper) 96%,transparent));color:var(--ink)}
+:root .brand img{border-color:var(--line);text-shadow:none}
+:root .hero__top-shade{background:transparent}
+:root .site-header--inner{background:var(--paper);color:var(--ink)}
+:root .hero__foot a{color:white;background:#272f41e8;border-radius:30px;padding-left:13px}
+:root .hero__bottom-shade{background:transparent}
+@media(max-width:720px){:root .hero{background:var(--intro)}}
+:root .contact-form-wrap{background:linear-gradient(130deg,var(--card),color-mix(in srgb,var(--card) 85%,var(--spot)));border-color:var(--line)}
+:root .contact-form label{color:var(--ink)}
+:root .contact-form input,:root .contact-form textarea{background:var(--card);border-color:var(--copy);color:var(--ink)}
+:root .contact-form input::placeholder,:root .contact-form textarea::placeholder{color:var(--copy)}
+:root .contact-form input:focus,:root .contact-form textarea:focus{border-color:var(--act);outline:2px solid var(--act);outline-offset:1px}
+:root .contact-form__fallback{color:var(--act)}
+:root .contact-form__help[data-state]{color:var(--copy)!important}
+:root .cursor-glow,:root .cursor-glow.is-hovering{background:radial-gradient(circle,color-mix(in srgb,var(--bloom) 42%,transparent),transparent 72%)}
+:root .work-card__meta,:root .sk-case__film figcaption{color:var(--ink);background:var(--card)}
+:root .gallery-intro__label{color:var(--annotation)}
+:root .baze-ai-case__intro{background:linear-gradient(130deg,var(--paper),var(--intro))}
+:root .sk-case__storyboard figcaption{color:#34435B}
+:root .video-lightbox,:root .video-lightbox__top{color:white}
+:root .video-lightbox__notice{color:white}
+:root :is(button,a,summary):focus-visible{outline:3px solid var(--act);outline-offset:3px}
+
