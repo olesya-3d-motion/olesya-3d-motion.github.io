@@ -1291,13 +1291,14 @@ h1,h2,h3,h4,h5,h6,.direction-card__text h3,.case-card__text h3,.gallery-intro h1
 :root .ticker__item--pink,:root .ticker__star{color:var(--bandalt)}
 :root .site-header .header-cta,:root .pill--pink,:root .work-card__play,:root .work-card__zoom{background:var(--act)!important;color:white!important;border-color:transparent!important;box-shadow:0 5px 15px color-mix(in srgb,var(--act) 20%,transparent)!important}
 :root .site-header .header-cta:hover,:root .pill--pink:hover{background:var(--over)!important}
-:root .site-header{background:linear-gradient(to bottom,var(--paper),color-mix(in srgb,var(--paper) 96%,transparent));color:var(--ink)}
+:root .hero .site-header{background:transparent;color:#fff}
+:root .hero .brand img{border-color:rgba(255,255,255,.5)}
 :root .brand img{border-color:var(--line);text-shadow:none}
-:root .hero__top-shade{background:transparent}
+:root .hero__top-shade{background:linear-gradient(to bottom,rgba(19,18,30,.48),transparent)}
 :root .site-header--inner{background:var(--paper);color:var(--ink)}
-:root .hero__foot a{color:white;background:#272f41e8;border-radius:30px;padding-left:13px}
-:root .hero__bottom-shade{background:transparent}
-@media(max-width:720px){:root .hero{background:var(--intro)}}
+:root .hero__foot a{color:white}
+:root .hero__bottom-shade{background:linear-gradient(to top,rgba(17,17,24,.47),transparent)}
+
 :root .contact-form-wrap{background:linear-gradient(130deg,var(--card),color-mix(in srgb,var(--card) 85%,var(--spot)));border-color:var(--line)}
 :root .contact-form label{color:var(--ink)}
 :root .contact-form input,:root .contact-form textarea{background:var(--card);border-color:var(--copy);color:var(--ink)}
