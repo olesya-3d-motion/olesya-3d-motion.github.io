@@ -1315,3 +1315,41 @@ h1,h2,h3,h4,h5,h6,.direction-card__text h3,.case-card__text h3,.gallery-intro h1
 :root .video-lightbox__notice{color:white}
 :root :is(button,a,summary):focus-visible{outline:3px solid var(--act);outline-offset:3px}
 
+
+/* Estuary Rose Dawn - H approved refinement, 2026-12-02. */
+:root{--about:#EEE0DC;--cases:#D4DEEE;--intro:#D2E8E9;--services:#D2E8E9}
+:root .lead{background:radial-gradient(ellipse at 2% 12%,#9CCFD1 0%,transparent 68%),radial-gradient(ellipse at 98% 20%,#B9DDDF 0%,transparent 65%),#D2E8E9}
+:root .lead:before{display:none}
+:root .directions{background:linear-gradient(180deg,#D2E8E9 0%,#C7E4E5 60%,#D2E8E9 100%);padding-bottom:clamp(48px,5vw,82px)}
+:root .projects{padding-top:clamp(40px,4.2vw,70px);background:linear-gradient(180deg,#D2E8E9 0%,#D4DEEE 12%,#D4DEEE 100%)}
+:root .projects .section-heading .eyebrow{padding-bottom:0}
+:root .projects .section-heading .eyebrow:after{display:none!important;content:none!important}
+:root .direction-grid .direction-card{box-shadow:0 24px 44px -20px #337179A0,0 4px 12px #33717916}
+:root .direction-grid .direction-card.pop-in.is-visible:hover,:root .direction-grid .direction-card.pop-in.is-open{box-shadow:0 26px 52px -20px #337179B0,0 4px 12px #33717920}
+:root .case-card{box-shadow:0 24px 50px -25px #4755A76B,0 4px 12px #4755A710}
+:root .case-card:hover{box-shadow:0 26px 52px -20px #4755A78C}
+:root .projects .case-card .case-art--city{background:#D4DEEE;display:block}
+:root .projects .case-card .case-art--city img{display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:center;border-radius:0;box-shadow:none;transform:none;transition:transform .45s}
+:root .projects .case-card:hover .case-art--city img{transform:scale(1.015)}
+:root .direction-card--3d .direction-card__image{background:linear-gradient(135deg,#798BAC,#536687);border-radius:15px}
+:root .direction-card--3d .direction-card__grain{display:none!important}
+:root .direction-card--3d .direction-card__figure,:root .direction-card--3d .direction-card__figure-mobile{filter:saturate(.83)}
+:root .about{background:linear-gradient(120deg,#F8F5F3,#EEE0DC 45%,#EEE0DC);padding-block:clamp(60px,8vw,120px)}
+:root .about__inner{grid-template-columns:minmax(0,420px) minmax(0,1fr);grid-template-rows:auto;gap:clamp(30px,7vw,95px);align-items:center}
+:root .about__portrait{grid-column:1;grid-row:1;width:100%;max-width:420px;margin:auto;align-self:center;justify-self:center;order:0}
+:root .about__content{grid-column:2;grid-row:1;align-self:center}
+:root .about__content h2{margin-top:8px}
+:root .contact{background:linear-gradient(145deg,#626FAF,#58669F);color:#fff}
+:root .contact h2{color:#fff;font-family:'Unbounded','Segoe UI',Arial,sans-serif!important;font-size:clamp(30px,2.6vw,32px)!important;font-weight:500!important;letter-spacing:.03em!important;line-height:1.36!important}
+:root .contact h2 .accent{font-family:inherit;font-style:normal;font-weight:inherit;font-size:inherit;letter-spacing:inherit;color:#fff}
+:root .contact .eyebrow,:root .contact__intro p,:root .contact .footer,:root .contact .footer a{color:#fff}
+:root .contact .contact-form-wrap{background:#FFFFFF13;border-color:#FFFFFF55;box-shadow:0 18px 48px #222C3D20}
+:root .contact-form label{color:#fff}
+:root .contact-form input,:root .contact-form textarea{background:#F8F5F3;color:#222C3D;border-color:#DCE0EF}
+:root .contact .contact-form__button{background:#91CBCD!important;color:#222C3D!important;box-shadow:none!important}
+:root .contact .contact-form__button:hover{background:#B9DDDF!important;color:#222C3D!important}
+:root .contact-form__fallback,:root .contact-form__help,:root .contact-form__help[data-state]{color:#FFFFFF!important}
+:root .contact .footer{border-color:#FFFFFF45}
+:root .contact :is(a,button,input,textarea):focus-visible{outline:2px solid #D2E8E9;outline-offset:3px}
+:root .cursor-glow,:root .cursor-glow.is-hovering{mix-blend-mode:normal;background:radial-gradient(circle,#C6858F42 0%,#6F79BD22 35%,transparent 73%)}
+@media(max-width:720px){:root .about__inner{grid-template-columns:minmax(0,1fr);gap:30px}:root .about__portrait{grid-column:1;grid-row:auto;width:min(74vw,330px)}:root .about__content{grid-column:1;grid-row:auto}:root .contact h2{font-size:clamp(24px,5.8vw,30px)!important}}
