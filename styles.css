@@ -1332,7 +1332,7 @@ h1,h2,h3,h4,h5,h6,.direction-card__text h3,.case-card__text h3,.gallery-intro h1
 :root .projects .case-card .case-art--city img{display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:center;border-radius:0;box-shadow:none;transform:none;transition:transform .45s}
 :root .projects .case-card:hover .case-art--city img{transform:scale(1.015)}
 :root .direction-card--3d .direction-card__image{background:linear-gradient(135deg,#798BAC,#536687);border-radius:15px}
-:root .direction-card--3d .direction-card__grain{display:none!important}
+:root .direction-card--3d .direction-card__grain{display:block!important}
 :root .direction-card--3d .direction-card__figure,:root .direction-card--3d .direction-card__figure-mobile{filter:saturate(.83)}
 :root .about{background:linear-gradient(120deg,#F8F5F3,#EEE0DC 45%,#EEE0DC);padding-block:clamp(60px,8vw,120px)}
 :root .about__inner{grid-template-columns:minmax(0,420px) minmax(0,1fr);grid-template-rows:auto;gap:clamp(30px,7vw,95px);align-items:center}
