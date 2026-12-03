@@ -1,0 +1,69 @@
+name: Publish cafe shimmer and corrected insurance illustration
+on:
+  push:
+    paths:
+      - '.github/workflows/estuary-media-20261203.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install media tools
+        run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - name: Optimize original cafe video and extract exact 3 second poster
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd assets/ai
+          test -s '@Video2.mp4'
+          test -s 3fin.png
+          ffmpeg -nostdin -hide_banner -loglevel error -y -i '@Video2.mp4' -map 0:v:0 -an -c:v libx264 -preset slow -crf 23 -pix_fmt yuv420p -movflags +faststart cafe-shimmer.mp4
+          ffmpeg -nostdin -hide_banner -loglevel error -y -ss 3 -i '@Video2.mp4' -frames:v 1 -c:v libwebp -quality 85 cafe-shimmer-poster-t03.webp
+          ffmpeg -nostdin -hide_banner -loglevel error -y -i 3fin.png -frames:v 1 -c:v libwebp -quality 92 insurance-3.webp
+          test -s cafe-shimmer.mp4
+          test -s cafe-shimmer-poster-t03.webp
+          test -s insurance-3.webp
+          ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate:format=duration,size -of json cafe-shimmer.mp4
+      - name: Update only the left half of the AI card
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from pathlib import Path
+          p = Path('index.html')
+          s = p.read_text()
+          old = '<div class="direction-card__image"><img alt="AI Visuals — кристальная улица и рекламная визуализация парфюма" loading="lazy" src="assets/ai/cover-duo.webp"/>'
+          new = '<div class="direction-card__image direction-card__image--ai"><img class="direction-card__duo" alt="AI Visuals — кристальная улица и рекламная визуализация парфюма" loading="lazy" src="assets/ai/cover-duo.webp"/><img class="direction-card__cafe-poster" alt="" loading="lazy" src="assets/ai/cafe-shimmer-poster-t03.webp"/><video class="direction-card__cafe" muted="" loop="" playsinline="" autoplay="" preload="metadata" poster="assets/ai/cafe-shimmer-poster-t03.webp" aria-hidden="true"><source src="assets/ai/cafe-shimmer.mp4" type="video/mp4"/></video>'
+          if new not in s:
+              assert s.count(old) == 1, 'Expected AI card markup not found'
+              p.write_text(s.replace(old,new,1))
+          css = Path('styles.css')
+          s = css.read_text()
+          patch = """
+          /* Estuary — animated cafe, preserve original right-hand beauty composition */
+          :root .direction-card__image--ai .direction-card__duo{transform:none}
+          :root .direction-card__image--ai .direction-card__cafe-poster,:root .direction-card__image--ai .direction-card__cafe{position:absolute;inset:0 auto 0 0;width:50%;height:100%;display:block;object-fit:cover;object-position:center;transform:none;pointer-events:none}
+          :root .direction-card__image--ai .direction-card__cafe-poster{z-index:1}
+          :root .direction-card__image--ai .direction-card__cafe{z-index:2}
+          :root .direction-card__image--ai .direction-card__number{z-index:3}
+          @media(prefers-reduced-motion:reduce){:root .direction-card__image--ai .direction-card__cafe{display:none}}
+          """
+          if '/* Estuary — animated cafe' not in s:
+              css.write_text(s+'\n'+patch)
+          PY
+      - name: Commit only finished website assets and targeted code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ai/cafe-shimmer.mp4 assets/ai/cafe-shimmer-poster-t03.webp assets/ai/insurance-3.webp index.html styles.css
+          if ! git diff --cached --quiet; then
+            git commit -m "Animate cafe card with optimized video and exact 03s poster; replace water illustration"
+            git pull --rebase origin main
+            git push origin main
+          fi
