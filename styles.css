@@ -1311,6 +1311,14 @@ h1,h2,h3,h4,h5,h6,.direction-card__text h3,.case-card__text h3,.gallery-intro h1
 :root .work-card__meta,:root .sk-case__film figcaption{color:var(--ink);background:var(--card)}
 :root .gallery-intro__label{color:var(--annotation)}
 :root .baze-ai-case__intro{--accent:#303A75;--lav:#303A75;background:linear-gradient(180deg,#D2A4B7 0%,var(--paper) 100%)}
+
+/* Individual case gradients — 2026-12-05. Darker top, lighter body. */
+:root .sk-case{background:#F2E9E0}
+:root .sk-case__intro{position:relative;isolation:isolate;--accent:#303A75;--lav:#303A75}
+:root .sk-case__intro::before{content:'';position:absolute;z-index:-1;inset:0 auto 0 50%;width:100vw;transform:translateX(-50%);background:linear-gradient(180deg,#C5CBD4 0%,#F2E9E0 100%);pointer-events:none}
+:root .baze-editorial{background:#E5E9F3}
+:root .baze-editorial__intro{--muted:#222C3D;background:linear-gradient(180deg,#93A6C8 0%,#E5E9F3 100%)}
+
 :root .sk-case__storyboard figcaption{color:#34435B}
 :root .video-lightbox,:root .video-lightbox__top{color:white}
 :root .video-lightbox__notice{color:white}
