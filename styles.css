@@ -1310,7 +1310,7 @@ h1,h2,h3,h4,h5,h6,.direction-card__text h3,.case-card__text h3,.gallery-intro h1
 :root .cursor-glow,:root .cursor-glow.is-hovering{background:radial-gradient(circle,color-mix(in srgb,var(--bloom) 42%,transparent),transparent 72%)}
 :root .work-card__meta,:root .sk-case__film figcaption{color:var(--ink);background:var(--card)}
 :root .gallery-intro__label{color:var(--annotation)}
-:root .baze-ai-case__intro{background:linear-gradient(180deg,#EEE0DC 0%,var(--paper) 100%)}
+:root .baze-ai-case__intro{background:linear-gradient(180deg,#E8C8D6 0%,var(--paper) 100%)}
 :root .sk-case__storyboard figcaption{color:#34435B}
 :root .video-lightbox,:root .video-lightbox__top{color:white}
 :root .video-lightbox__notice{color:white}
