@@ -57,12 +57,22 @@ document.addEventListener('DOMContentLoaded',function(){
 #about .about__bag.flwr-playing .flwr-fallback{visibility:hidden}
 @media(max-width:680px){#about .about__bag{margin-bottom:24px}}
 </style><style id="estuary-static-light-20261217">
+/* Single optical field per section; no stretched raster strips. */
 :root #about .tools{border-top:0}
-/* Actual PSD light layer, recolored raster; gradients only blend section edges. */
-:root #services.directions{background:linear-gradient(180deg,#D2E8E9,transparent 12%,transparent 80%,#BCDEE3),url("data:image/webp;base64,UklGRpgBAABXRUJQVlA4IIwBAABQDACdASpkAIUAPpE8m0uls68ipbF66nASCWdu4DBn5+4OCM4TQZfW+gAJ4KfslWd8B012QddtBVgJ9UFh29TuvKOSopF318AP7WfEIpqMn8Fb3qBj6yNSAwpE+fGzwcybro2glwge+p5dAAD+7jpCmtyn+9f+pvO3nYkreJ09xJQn5F/1NVr1U1yGCWwWafHAWb74GJb25iOPbEX4SvxOQ7RCQCVkaiYBwXRENBChKtsLGAmFYsYUBixGl0/jI34OoLaYxXFMbSfp/D6LCJzgLMcM+onZCU1D22YYNUcUGWexyUJqZBdP50/ynATAjoS9p62WBKb0alkTU3k1us+6KdafPIX0bITyuz2PYBXbC9lL6JcWuEsv4k/F51sZWWw/CRb6vrzgFUkVgMlvqFwpC3FnDMb+KwKPCnoctgsEKWCmxUdpBc3CEfn1z6p5dQBivCL2TqiYtdbG9UI1xklXJ5Q6ihX6xgA4/QFeYSsZ26TYfo8lnOfWQ2eNQ2SDBR36QLPnAq/E9OPgAAA=") center/100% 100% no-repeat}
-:root #cases.projects{background:linear-gradient(180deg,#BCDEE3 0%,transparent 22%,transparent 72%,#EFDCE7 100%),linear-gradient(125deg,#BCDEE3,#DEE2ED 48%,#A5B0CE 100%)}
-:root #about.about{background:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAA2CAIAAAB1HU8BAAAAYUlEQVR4nL2U2w0AIAgDgbj/Fv47iTO5AEdSQ/ATc7TFh+9zLVvL3WkjrfcSOVBqtInHREC5VSABfjsDxoeGahdd/bSSxx6yuJ584JaMEAYE1IvnbOoHAMdU2GXCKIfc6gEIsQN9YPvksAAAAABJRU5ErkJggg==") center bottom/100% 150px no-repeat,linear-gradient(180deg,#EFDCE7 0%,transparent 12%,transparent 48%,#A5B0CE 78%,#A5B0CE 100%),url("data:image/webp;base64,UklGRiIBAABXRUJQVlA4IBYBAACQCgCdASpkAIUAPpFEnEulo68hoIxB4BIJaW7f80w0DQ48EgUAefW02Khfk9TBcJ6+HwwIJ3u6Z3P2LvN1upY64Yee1PBe18jBjHfCXrRphyjjGIEXS207yuaJSIAA/vBnfu0ZtCpMLiO+JpWTFjOi5AN5+sWr4WRAFkyWozYxNbReaVw75+SZABGsjhVKUGuZf0wWBPXgSK+G+xd0IqVd5gOCgXjOYSE97JOTxsJh6IfPhMJYQc6joErSO+M9sGOWh655v4XxT8Up/sxPIVuGyuePPG23Ju/4giFvlkvBnC/lHjGypR6ZYtY8bCdwiISEWI0wUfco5/rMm4p0bLk/Gn3ke+7jV61cNPxlyxYezrviXQAAAA==") center/100% 100% no-repeat}
-:root #contact.contact{background:#54679A url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAVCAIAAAD0JTiZAAAAWElEQVR4nHXROxKAMAhFUXTc/xIt7O0SJB8SN/AuJWeG73E/r6m41t4aci4NbUwNEUODR9dQHcC9aSgIFSGoFDT/aNxosGDvCUC3yoTrMix41IYPnjJrZj8OQTqlIvAVDQAAAABJRU5ErkJggg==") center top/100% 130px no-repeat;padding-top:max(150px,var(--section-padding,150px))}
+:root #intro.lead{background:#BCDEE3}
+:root #services.directions{
+ background:radial-gradient(ellipse 85% 70% at 92% 20%,#F8F5F3 0%,transparent 72%),linear-gradient(180deg,#BCDEE3 0%,#7EC0C9 45%,#BCDEE3 100%);
+}
+:root #cases.projects{
+ background:linear-gradient(180deg,#BCDEE3 0%,#BDC5DB 20%,#A5B0CE 72%,#BDC5DB 100%);
+}
+:root #about.about{
+ background:radial-gradient(ellipse 85% 48% at 78% 12%,#F8F5F3 0%,transparent 75%),linear-gradient(180deg,#EFDCE7 0%,#CBB9A5 43%,#EFDCDF 82%,#EFDCDF 100%);
+}
+:root #contact.contact{
+ background:linear-gradient(180deg,#EFDCDF 0px,#F8F5F3 36px,#DEE2ED 62px,#BDC5DB 90px,#A5B0CE 118px,#54679A 185px,#54679A 100%);
+ padding-top:clamp(205px,14vw,250px);
+}
 </style>
 </head><body>
 <section aria-label="Авторский анимированный баннер" class="hero" id="top"><div aria-hidden="true" class="hero__poster"></div><video aria-label="Видеобаннер с авторскими работами в 2D, 3D и AI" autoplay="" class="hero__video" id="heroVideo" loop="" muted="" playsinline="" poster="assets/banner-poster.jpg" preload="metadata"><source src="assets/banner.mp4" type="video/mp4"/></video><div class="hero__top-shade"></div><div class="hero__bottom-shade"></div><header class="site-header"><a aria-label="Олеся — на главную" class="brand" href="#top"><img alt="" src="assets/portrait.jpg"/><span><strong>Олеся</strong><small>2D/3D MOTION DESIGN</small></span></a><nav aria-label="Главная навигация" class="nav"><a href="#services">Направления</a><a href="#cases">Проекты</a><a href="#about">Обо мне</a></nav><a class="header-cta" href="#contact">Обсудить проект ↗︎</a></header><button class="hero__control" hidden="" id="heroPlay" type="button">▶ Смотреть анимацию</button><div class="hero__foot hero__foot--minimal"><a href="#intro">Листать вниз <span>↓</span></a></div></section>
