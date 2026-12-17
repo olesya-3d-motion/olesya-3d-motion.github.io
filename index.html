@@ -61,7 +61,7 @@ document.addEventListener('DOMContentLoaded',function(){
 body:has(#intro) main{background:none}
 .estuary-upper,.estuary-lower{display:flow-root;background-image:url("assets/ESTUARY_LIGHT_v16.png");background-repeat:no-repeat;background-origin:border-box;background-clip:border-box}
 .estuary-upper{background-size:100% 197.25%;background-position:center top;background-color:#D2E8E9}
-.estuary-lower{background-size:100% 206.9%;background-position:center bottom;background-color:#EEE0DC}
+.estuary-lower{background-size:100% 245%;background-position:center bottom;background-color:#EEE0DC}
 :root #intro.lead,:root #services.directions,:root #cases.projects,:root #about.about,:root #contact.contact{background:none!important}
 :root #intro.lead::before{content:none!important;display:none!important}
 body:has(#intro) .cursor-glow{display:none!important}
@@ -69,10 +69,6 @@ body:has(#intro) .cursor-glow{display:none!important}
 :root #contact.contact{padding-top:clamp(44px,6vw,85px)}
 :root #contact .contact__intro h2,:root #contact .contact__intro h2 .accent,:root #contact .contact__intro p,:root #contact .eyebrow,:root #contact .contact-form label,:root #contact .contact-form__fallback,:root #contact .contact-form__help[data-state]{color:#fff!important}
 :root #contact .contact-form-wrap{background:#FFFFFF13;border-color:#FFFFFF55}
-/* Preserve the original PNG and its ticker alignment; deepen only the final contact approach. */
-.estuary-lower{position:relative;isolation:isolate}
-.estuary-lower::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(to bottom,transparent 0,transparent calc(100% - var(--contact-height,650px) - 100px),#54679A calc(100% - var(--contact-height,650px) + 35px),#54679A 100%)}
-</style><script>document.addEventListener('DOMContentLoaded',()=>{const c=document.querySelector('#contact'),p=document.querySelector('.estuary-lower');if(c&&p){const sync=()=>p.style.setProperty('--contact-height',c.offsetHeight+'px');sync();new ResizeObserver(sync).observe(c)}});</script><style>
 </style>
 </head><body>
 <section aria-label="Авторский анимированный баннер" class="hero" id="top"><div aria-hidden="true" class="hero__poster"></div><video aria-label="Видеобаннер с авторскими работами в 2D, 3D и AI" autoplay="" class="hero__video" id="heroVideo" loop="" muted="" playsinline="" poster="assets/banner-poster.jpg" preload="metadata"><source src="assets/banner.mp4" type="video/mp4"/></video><div class="hero__top-shade"></div><div class="hero__bottom-shade"></div><header class="site-header"><a aria-label="Олеся — на главную" class="brand" href="#top"><img alt="" src="assets/portrait.jpg"/><span><strong>Олеся</strong><small>2D/3D MOTION DESIGN</small></span></a><nav aria-label="Главная навигация" class="nav"><a href="#services">Направления</a><a href="#cases">Проекты</a><a href="#about">Обо мне</a></nav><a class="header-cta" href="#contact">Обсудить проект ↗︎</a></header><button class="hero__control" hidden="" id="heroPlay" type="button">▶ Смотреть анимацию</button><div class="hero__foot hero__foot--minimal"><a href="#intro">Листать вниз <span>↓</span></a></div></section>
