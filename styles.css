@@ -1270,7 +1270,7 @@ h1,h2,h3,h4,h5,h6,.direction-card__text h3,.case-card__text h3,.gallery-intro h1
 :root{
  --paper:#F8F5F3;--intro:#D2E8E9;--services:#D2E8E9;--cases:#EEE0DC;--card:#FFFDFC;--about:#DCE0EF;--contact:#F8F5F3;
  --ink:#222C3D;--copy:#34435B;--headline:#4755A7;--act:#4755A7;--over:#3D4787;--annotation:#4755A7;--linecolor:#BDC5DB;
- --band:#4755A7;--bandink:#FFFFFF;--bandalt:#FFFFFF;--bloom:#DDC2CE;--spot:#B9DDDF;--tag:#E0E3EC
+ --band:#6F79BD;--bandink:#FFFFFF;--bandalt:#FFFFFF;--bloom:#DDC2CE;--spot:#B9DDDF;--tag:#E0E3EC
 }
 
 :root{--bg:var(--paper);--panel:var(--card);--panel2:var(--tag);--text:var(--ink);--muted:var(--copy);--accent:var(--headline);--lav:var(--annotation);--line:var(--linecolor);--blue:var(--annotation);--rose:var(--headline);--action:var(--act);--action-hover:var(--over);color-scheme:light}
