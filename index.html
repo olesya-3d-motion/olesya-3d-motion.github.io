@@ -94,7 +94,14 @@ const box=document.querySelector('#about .about__bag'),v=box.querySelector('vide
 const ua=navigator.userAgent;
 const apple=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 const safari=/Safari/.test(ua)&&!/Chrome|Chromium|CriOS|Edg|OPR|Android|Firefox/.test(ua);
-if(apple||safari||matchMedia('(prefers-reduced-motion: reduce)').matches||!v.canPlayType('video/webm; codecs="vp9"'))return;
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+if(apple||safari||!v.canPlayType('video/webm; codecs="vp9"')){
+  const fallback=box.querySelector('.flwr-fallback');
+  const animated=new Image();
+  animated.onload=()=>{fallback.src=animated.src;};
+  animated.src='assets/BagFLWR_mobile.webp';
+  return;
+}
 v.muted=true;
 v.addEventListener('playing',()=>box.classList.add('flwr-playing'));
 v.addEventListener('error',()=>box.classList.remove('flwr-playing'));
