@@ -62,6 +62,9 @@ body:has(#intro) main{background:none}
 .estuary-upper,.estuary-lower{display:flow-root;background-image:url("ESTUARY_LIGHT_v18.png");background-repeat:no-repeat;background-origin:border-box;background-clip:border-box}
 .estuary-upper{background-size:100% 197.25%;background-position:center top;background-color:#D2E8E9}
 .estuary-lower{background-size:100% 206.9%;background-position:center bottom;background-color:#EEE0DC}
+@media (max-width: 720px) {
+  .estuary-lower { background-image: url("ESTUARY_LIGHT_MOBILE_v01.png"); }
+}
 :root #intro.lead,:root #services.directions,:root #cases.projects,:root #about.about,:root #contact.contact{background:none!important}
 :root #intro.lead::before{content:none!important;display:none!important}
 body:has(#intro) .cursor-glow{display:none!important}
